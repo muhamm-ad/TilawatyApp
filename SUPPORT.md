@@ -13,7 +13,12 @@
 ## App information
 
 - **Name:** Tilawaty
-- **Website:** <https://tilawaty.app>
+- **Website:** <https://www.tilawaty.app>
+- **Support form:** <https://www.tilawaty.app/en/support>
+- **Email:** <support@tilawaty.app>
+- **Privacy policy:** <https://www.tilawaty.app/en/privacy>
+- **Terms:** <https://www.tilawaty.app/en/terms>
+- **Website privacy:** <https://www.tilawaty.app/en/website-privacy>
 - **Platforms:** Android, iOS
 - **Languages:** English, French
 - **Privacy:** No account; data stays on your device

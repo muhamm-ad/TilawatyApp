@@ -1,6 +1,6 @@
 # Tilawaty App (Issues Tracker)
 
-**Public issue tracker for [Tilawaty](https://tilawaty.app)**. A Quran reader with reading-progress tracking for Muslims who read regularly or complete a khatma (full reading). Available on Android and iOS. All data stays on your device; there is no account and no analytics.
+**Public issue tracker for [Tilawaty](https://www.tilawaty.app)**. A Quran reader with reading-progress tracking for Muslims who read regularly or complete a khatma (full reading). Available on Android and iOS. All data stays on your device; there is no account and no analytics.
 
 ## How to report a bug
 
@@ -30,7 +30,12 @@ If you believe you found a security vulnerability, **do not** open a public issu
 
 ## Links
 
-- Website: [tilawaty.app](https://tilawaty.app)
-- Support: [SUPPORT.md](SUPPORT.md)
+- Website: [tilawaty.app](https://www.tilawaty.app)
+- Website support: [tilawaty.app/en/support](https://www.tilawaty.app/en/support)
+- Privacy: [tilawaty.app/en/privacy](https://www.tilawaty.app/en/privacy)
+- Terms: [tilawaty.app/en/terms](https://www.tilawaty.app/en/terms)
+- Website privacy: [tilawaty.app/en/website-privacy](https://www.tilawaty.app/en/website-privacy)
+- Email: [support@tilawaty.app](mailto:support@tilawaty.app)
+- Support (this tracker): [SUPPORT.md](SUPPORT.md)
 - Security: [SECURITY.md](SECURITY.md)
 - Code of Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)

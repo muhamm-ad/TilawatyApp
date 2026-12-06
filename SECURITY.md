@@ -27,4 +27,4 @@ Tilawaty stores all data on the device and does not use accounts or analytics. S
 
 ## Preferred channel
 
-GitHub Security Advisories for `muhamm-ad/TilawatyApp` (no public contact email is defined yet).
+GitHub Security Advisories for `muhamm-ad/TilawatyApp` are the preferred reporting channel. For non-sensitive contact, or as a fallback if Advisories is unavailable, write to support@tilawaty.app.
