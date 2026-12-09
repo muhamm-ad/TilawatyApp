@@ -32,7 +32,7 @@ Thank you for helping improve Tilawaty. This repository is an **issues-only** pu
 Maintainers apply labels. New issues start with `needs-triage` plus a type (`bug` / `enhancement` / etc.). After triage you will typically see:
 
 - A **priority**: `priority: high` | `priority: medium` | `priority: low`
-- An **area**: e.g. `area: reading`, `area: progress`, `area: bookmarks`, `area: audio`, `area: translations`, `area: reminders`, `area: backup`, `area: settings`, `area: browse`, `area: i18n`, `area: ui`, `area: a11y`, `area: performance`
+- An **area**: e.g. `area: reading`, `area: progress`, `area: bookmarks`, `area: audio`, `area: player`, `area: memorisation`, `area: translations`, `area: reminders`, `area: backup`, `area: settings`, `area: browse`, `area: i18n`, `area: ui`, `area: a11y`, `area: performance`
 - Possibly `needs-info`, `confirmed`, `tracked-in-app`, or `website-impact`
 
 ## Pull requests (this repo only)

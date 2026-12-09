@@ -39,6 +39,8 @@ body:
         - browse
         - bookmarks
         - audio
+        - player
+        - memorisation
         - translations
         - reminders
         - backup

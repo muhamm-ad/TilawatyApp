@@ -6,3 +6,6 @@ contact_links:
   - name: Security vulnerability
     url: https://github.com/muhamm-ad/TilawatyApp/security/advisories/new
     about: Report a security issue privately. Do not open a public issue.
+  - name: Website support
+    url: https://www.tilawaty.app/en/support
+    about: Use the Tilawaty website form, or write to support@tilawaty.app, for help outside this tracker.
